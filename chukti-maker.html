@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"><title>চুক্তি-মেকার</title>
+<meta name="claude:search" content="চুক্তি-মেকার হলো বাংলা ভাষার অনলাইন আইনি চুক্তিপত্র তৈরির টুল। ব্যবহারকারী চুক্তির ধরন বেছে তথ্য দেন, প্রিভিউ দেখেন এবং ডেমো ১০ টাকার বিকাশ/নগদ পেমেন্টের পর প্রিন্ট বা PDF করেন। নীল-সবুজ রঙের মোবাইল-ফ্রেন্ডলি ডিজাইন; বাসা ভাড়া, গাড়ি বিক্রয়, বায়নাপত্র, হলফনামা ইত্যাদি। প্রিভিউতে প্রতিটি চুক্তির জন্য প্রযোজ্য স্ট্যাম্পের মূল্য দেখানো হয়।">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0F172A;--em:#059669;--bg:#f8fafc;--card:#fff;--tx:#0F172A;--mut:#64748b;--bd:#e2e8f0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1220;--card:#162033;--tx:#e8eef7;--mut:#9fb0c6;--bd:#26344d}}
+*{box-sizing:border-box}body{margin:0;font-family:'Hind Siliguri',system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6}
+.w{max-width:960px;margin:auto;padding:0 16px}
+.hero{background:#0F172A;border-bottom:4px solid #059669;color:#fff;padding:48px 0;text-align:center}
+.hero h1{font-size:clamp(22px,5vw,38px);margin:8px 0 16px;line-height:1.35}
+.badges span{display:inline-block;background:#ffffff1f;border-radius:99px;padding:4px 12px;margin:3px;font-size:14px}
+.btn{background:var(--em);color:#fff;border:0;border-radius:10px;padding:12px 22px;font:600 16px inherit;font-family:inherit;cursor:pointer}
+.btn.o{background:transparent;color:var(--tx);border:1px solid var(--bd)}.btn:disabled{opacity:.5}
+section{padding:32px 0}h2{font-size:24px;margin:0 0 16px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px}
+.tpl{cursor:pointer;text-align:left;font-family:inherit;color:inherit}.tpl:hover{border-color:var(--em)}.tpl b{display:block;font-size:17px}.tpl small{color:var(--mut)}.ic{width:32px;height:32px;border-radius:4px;background:var(--em);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:8px}.stb{background:#fffbeb;border:1px solid #d97706;border-left:5px solid #d97706;color:#78350f;padding:10px 14px;margin-bottom:12px;border-radius:4px}.stb small{display:block;color:#92400e}
+.steps{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}.steps span{flex:1;min-width:70px;text-align:center;padding:6px;border-radius:8px;background:var(--bd);font-size:13px}.steps .on{background:var(--em);color:#fff}
+label{display:block;font-size:14px;color:var(--mut)}input,select{width:100%;padding:10px;border:1px solid var(--bd);border-radius:8px;font:inherit;background:var(--card);color:var(--tx)}
+.f{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-bottom:12px}
+fieldset{border:1px solid var(--bd);border-radius:12px;margin:0 0 14px;padding:12px}legend{font-weight:700;color:var(--em);padding:0 6px}
+.paper{background:#fff;color:#111;border:1px solid var(--bd);padding:24px;position:relative;overflow:hidden;font-size:15px;line-height:1.9;text-align:justify}
+.stamp{height:3.5in;border:2px dashed #94a3b8;display:flex;align-items:center;justify-content:center;color:#94a3b8;text-align:center;margin-bottom:18px;padding:8px}
+.wm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;z-index:2}
+.wm span{transform:rotate(-30deg);font-size:clamp(20px,4vw,34px);font-weight:700;color:#dc262633;text-align:center;line-height:1.5}
+.lock{user-select:none;-webkit-user-select:none}
+.paper h3{text-align:center;margin:0 0 12px}.sig{display:flex;justify-content:space-between;gap:12px;margin-top:40px;flex-wrap:wrap}
+.m{position:fixed;inset:0;background:#000a;display:flex;align-items:center;justify-content:center;z-index:9;padding:16px}
+.m .card{max-width:380px;width:100%}.pay{display:flex;gap:8px;margin:10px 0}.pay button{flex:1;padding:12px;border-radius:10px;border:2px solid var(--bd);background:var(--card);color:var(--tx);font:600 16px inherit;font-family:inherit;cursor:pointer}
+.pay .bk.on{border-color:#e2136e;color:#e2136e}.pay .ng.on{border-color:#f6921e;color:#f6921e}
+details{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 14px;margin-bottom:8px}summary{cursor:pointer;font-weight:600}
+footer{background:var(--navy);color:#cbd5e1;padding:24px 0;font-size:14px;text-align:center}
+.hide{display:none}.ok{background:#05966922;border:1px solid var(--em);border-radius:10px;padding:10px;margin-bottom:12px}
+@media print{body *{visibility:hidden}.paper,.paper *{visibility:visible}.paper{position:absolute;left:0;top:0;width:100%;border:0;padding:0 .6in}.stamp{border:0!important;background:none!important;color:transparent!important}.stamp *,.nop{display:none!important}@page{size:A4;margin:.5in}}
+</style></head><body>
+<div class="hero"><div class="w"><div style="font-size:18px;font-weight:600">চুক্তি-মেকার</div>
+<h1>উকিল বা কম্পিউটার দোকানে ৫০০ টাকা নয়, মাত্র ১০ টাকায় ২ মিনিটে তৈরি করুন নির্ভুল আইনি চুক্তিপত্র!</h1>
+<div class="badges"><span>বাংলাদেশী আইন অনুযায়ী</span><span>নিরাপদ পেমেন্ট</span><span>২ মিনিটে প্রস্তুত</span></div><br>
+<button class="btn" onclick="go('app')">শুরু করুন</button></div></div>
+
+<section id="app"><div class="w"><div class="steps" id="st"></div><div id="main"></div></div></section>
+
+<section><div class="w"><h2>কীভাবে কাজ করে</h2><div class="grid">
+<div class="card"><div class="ic">১</div><b>চুক্তি বাছুন</b><br>প্রয়োজনীয় চুক্তিপত্রের ধরন নির্বাচন করুন।</div>
+<div class="card"><div class="ic">২</div><b>তথ্য দিন</b><br>সহজ বাংলা ফরমে নাম, ঠিকানা, টাকার অংক লিখুন।</div>
+<div class="card"><div class="ic">৩</div><b>১০ টাকা দিন ও প্রিন্ট করুন</b><br>বিকাশ/নগদে পেমেন্ট করে PDF বা প্রিন্ট নিন।</div></div></div></section>
+
+<section><div class="w"><h2>সাধারণ প্রশ্ন</h2>
+<details><summary>এটি কি আইনগতভাবে বৈধ?</summary><p>চুক্তিপত্রটি বাংলাদেশের প্রচলিত চুক্তি আইন, ১৮৭২ অনুযায়ী সাজানো। তবে বৈধতার জন্য যথাযথ স্ট্যাম্পে স্বাক্ষর, সাক্ষী এবং প্রয়োজনে নোটারি/রেজিস্ট্রেশন জরুরি।</p></details>
+<details><summary>কীভাবে স্ট্যাম্প পেপারে প্রিন্ট করব?</summary><p>প্রিভিউর উপরের ৩.৫ ইঞ্চি ফাঁকা স্থান স্ট্যাম্পের জন্য ছাড়া আছে। আসল নন-জুডিশিয়াল স্ট্যাম্প পেপার প্রিন্টারে দিয়ে প্রিন্ট করুন; লেখা নিচের অংশে ছাপা হবে।</p></details>
+<details><summary>কোন স্ট্যাম্পের দাম কত লাগবে?</summary><p>চুক্তির ধরন ও অংকের ওপর নির্ভর করে। নিশ্চিত হতে স্ট্যাম্প বিক্রেতা বা আইনজীবীর সাথে কথা বলুন।</p></details>
+<details><summary>আমার তথ্য কি সংরক্ষিত হয়?</summary><p>এই ডেমো সংস্করণে তথ্য শুধু আপনার ব্রাউজারে থাকে, কোথাও জমা হয় না।</p></details></div></section>
+
+<footer><div class="w">সতর্কবার্তা: এটি একটি অটোমেটেড ডকুমেন্ট তৈরির টুল, আইনজীবীর বিকল্প নয়। বড় বা জটিল আইনি বিষয়ে লাইসেন্সপ্রাপ্ত আইনজীবীর পরামর্শ নিন।<br>© চুক্তি-মেকার</div></footer>
+
+<div id="modal"></div>
+<script>
+var $=function(i){return document.getElementById(i)};
+var BN='০১২৩৪৫৬৭৮৯';function bn(s){return String(s==null?'':s).replace(/\d/g,function(d){return BN[d]})}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function go(id){$(id).scrollIntoView({behavior:'smooth'})}
+function dt(s){if(!s)return '...';var a=s.split('-');return bn(a[2]+'/'+a[1]+'/'+a[0])}
+function tk(v){return bn(v||'...')+' ('+bn(v||'...')+') টাকা'}
+// ===== টেমপ্লেট =====
+var T=[
+{k:'rent',st:'৩০০ টাকার নন-জুডিশিয়াল স্ট্যাম্প',t:'বাসা ভাড়ার চুক্তিপত্র',d:'বাড়িওয়ালা ও ভাড়াটিয়ার মধ্যে ভাড়ার চুক্তি',a:'বাড়িওয়ালা',b:'ভাড়াটিয়া',il:'ভাড়ার বাসার বিবরণ ও ঠিকানা',pl:'মাসিক ভাড়া (টাকা)',al:'অগ্রিম/জামানত (টাকা)',law:'বাড়ি ভাড়া নিয়ন্ত্রণ আইন, ১৯৯১ ও চুক্তি আইন, ১৮৭২',cl:function(d){return['দ্বিতীয় পক্ষ প্রতি ইংরেজি মাসের ৫ তারিখের মধ্যে মাসিক '+tk(d.price)+' ভাড়া প্রথম পক্ষকে পরিশোধ করিবেন।','দ্বিতীয় পক্ষ জামানত/অগ্রিম বাবদ '+tk(d.adv)+' প্রথম পক্ষকে প্রদান করিয়াছেন, যাহা চুক্তি শেষে বকেয়া সমন্বয় সাপেক্ষে ফেরতযোগ্য।','চুক্তির মেয়াদ '+bn(d.dur||'...')+' মাস, কার্যকর তারিখ '+dt(d.date)+' হইতে।','কোনো পক্ষ চুক্তি বাতিল করিতে চাহিলে অন্যপক্ষকে '+bn(d.ntc||'...')+' মাস পূর্বে লিখিত নোটিশ দিতে হইবে।','দ্বিতীয় পক্ষ সম্পত্তি সুন্দর ও পরিচ্ছন্ন রাখিবেন, প্রথম পক্ষের লিখিত অনুমতি ব্যতীত সাবলেট দিতে বা কাঠামোগত পরিবর্তন করিতে পারিবেন না।','বিদ্যুৎ, গ্যাস ও পানির বিল ভাড়াটিয়া পরিশোধ করিবেন, অন্যথায় সংশ্লিষ্ট ক্ষেত্রে সার্ভিস চার্জ পূর্ব সম্মতিতে নির্ধারিত হইবে।']}},
+{k:'shop',st:'৩০০ টাকার নন-জুডিশিয়াল স্ট্যাম্প',t:'দোকান/অফিস ভাড়ার চুক্তিপত্র',d:'বাণিজ্যিক স্থান ভাড়ার চুক্তি',a:'মালিক',b:'ভাড়াটিয়া',il:'দোকান/অফিসের বিবরণ ও ঠিকানা',pl:'মাসিক ভাড়া (টাকা)',al:'অগ্রিম/সালামি (টাকা)',law:'বাড়ি ভাড়া নিয়ন্ত্রণ আইন, ১৯৯১ ও চুক্তি আইন, ১৮৭২',cl:function(d){return['দ্বিতীয় পক্ষ প্রতি মাসের ৭ তারিখের মধ্যে '+tk(d.price)+' মাসিক ভাড়া পরিশোধ করিবেন।','অগ্রিম বাবদ '+tk(d.adv)+' প্রথম পক্ষ গ্রহণ করিয়াছেন।','মেয়াদ '+bn(d.dur||'...')+' মাস, '+dt(d.date)+' তারিখ হইতে কার্যকর।',''+bn(d.ntc||'...')+' মাসের লিখিত নোটিশে চুক্তি অবসান করা যাইবে।','দ্বিতীয় পক্ষ শুধু বৈধ ব্যবসায়িক কাজে স্থানটি ব্যবহার করিবেন এবং ট্রেড লাইসেন্স সংক্রান্ত দায়িত্ব বহন করিবেন।']}},
+{k:'veh',st:'৩০০ টাকার নন-জুডিশিয়াল স্ট্যাম্প',t:'গাড়ি/মোটরসাইকেল বিক্রয় চুক্তিপত্র',d:'যানবাহন বিক্রয়ের চুক্তি',a:'বিক্রেতা',b:'ক্রেতা',il:'যানবাহনের বিবরণ (মডেল, রেজি. নং, ইঞ্জিন/চেসিস নং)',pl:'মোট বিক্রয়মূল্য (টাকা)',al:'বায়না/অগ্রিম (টাকা)',law:'পণ্য বিক্রয় আইন, ১৯৩০ ও চুক্তি আইন, ১৮৭২',cl:function(d){return['যানবাহনের বিবরণ: '+esc(d.item)+'।','মোট বিক্রয়মূল্য '+tk(d.price)+' নির্ধারিত হইয়াছে; ইহার মধ্যে '+tk(d.adv)+' অগ্রিম প্রদত্ত হইয়াছে।','অবশিষ্ট টাকা '+dt(d.date)+' তারিখে মালিকানা হস্তান্তরের সময় পরিশোধ্য।','বিক্রেতা ঘোষণা করিতেছেন যে যানবাহনটি সম্পূর্ণ দায়মুক্ত এবং কাগজপত্র (ব্লু-বুক, ট্যাক্স টোকেন) হালনাগাদ।','মালিকানা পরিবর্তনের (BRTA) দায়িত্ব উভয় পক্ষ সহযোগিতার সহিত সম্পন্ন করিবেন।']}},
+{k:'land',st:'৫০০ থেকে ২,০০০ টাকার নন-জুডিশিয়াল স্ট্যাম্প',sn:'জমির মূল্যের ওপর নির্ভরশীল। কেনার আগে সাব-রেজিস্ট্রি অফিস বা আইনজীবীর কাছে সঠিক মূল্য নিশ্চিত করুন।',t:'জমি ক্রয়-বিক্রয়ের বায়নাপত্র',d:'জমি কেনাবেচার বায়না চুক্তি',a:'বিক্রেতা',b:'ক্রেতা',il:'জমির বিবরণ (মৌজা, দাগ, খতিয়ান, পরিমাণ)',pl:'মোট বিক্রয়মূল্য (টাকা)',al:'বায়নার টাকা (টাকা)',law:'সম্পত্তি হস্তান্তর আইন, ১৮৮২ ও চুক্তি আইন, ১৮৭২',cl:function(d){return['বিক্রেতা নিম্নবর্ণিত জমি বিক্রয়ে সম্মত: '+esc(d.item)+'।','মোট মূল্য '+tk(d.price)+', বায়না বাবদ '+tk(d.adv)+' অদ্য গৃহীত হইল।','বায়নার তারিখ '+dt(d.date)+'; অবশিষ্ট টাকা পরিশোধপূর্বক '+bn(d.dur||'...')+' মাসের মধ্যে সাফ-কবলা দলিল রেজিস্ট্রি করিতে হইবে।','বিক্রেতা ঘোষণা করেন জমিটি নিষ্কণ্টক, দায়মুক্ত ও অন্যত্র বিক্রয়/বন্ধক নাই।','ক্রেতা নির্ধারিত সময়ে দলিল সম্পাদনে ব্যর্থ হইলে বায়নার টাকা বাজেয়াপ্ত হইবে; বিক্রেতা ব্যর্থ হইলে বায়নার দ্বিগুণ ফেরত দিবেন।']}},
+{k:'part',st:'২,০০০ থেকে ৪,০০০ টাকার নন-জুডিশিয়াল স্ট্যাম্প',sn:'ব্যবসার মূলধনের ওপর নির্ভরশীল। কেনার আগে আইনজীবীর কাছে সঠিক মূল্য নিশ্চিত করুন।',t:'ব্যবসায়িক অংশীদারিত্ব চুক্তিপত্র',d:'ব্যবসার পার্টনারশিপ চুক্তি',a:'অংশীদার-১',b:'অংশীদার-২',il:'ব্যবসার নাম, ধরন ও ঠিকানা',pl:'মোট মূলধন (টাকা)',al:'অংশীদার-২ এর বিনিয়োগ (টাকা)',law:'অংশীদারি আইন, ১৯৩২ ও চুক্তি আইন, ১৮৭২',cl:function(d){return['অংশীদারগণ নিম্নরূপ ব্যবসা পরিচালনা করিবেন: '+esc(d.item)+'।','মোট মূলধন '+tk(d.price)+'; তন্মধ্যে ২য় অংশীদারের বিনিয়োগ '+tk(d.adv)+'।','লাভ-ক্ষতি মূলধনের অনুপাতে বণ্টিত হইবে।','চুক্তি '+dt(d.date)+' হইতে '+bn(d.dur||'...')+' মাস কার্যকর থাকিবে।','অংশীদারিত্ব ত্যাগে '+bn(d.ntc||'...')+' মাস পূর্বে লিখিত নোটিশ দিতে হইবে।','সকল হিসাব নিয়মিত সংরক্ষিত হইবে এবং উভয় অংশীদার পরিদর্শনের অধিকার রাখিবেন।']}},
+{k:'aff',st:'৩০০ টাকার নন-জুডিশিয়াল স্ট্যাম্প',t:'সাধারণ হলফনামা',d:'নিজের বক্তব্যের শপথপত্র',a:'ঘোষক',b:'',il:'ঘোষণার বিষয়বস্তু',pl:'',al:'',law:'শপথ আইন, ১৮৭৩',cl:function(d){return['আমি এই মর্মে হলফ করিয়া ঘোষণা করিতেছি যে: '+esc(d.item)+'।','উপরে বর্ণিত সকল তথ্য আমার জ্ঞান ও বিশ্বাস মতে সত্য ও সঠিক; কোনো তথ্য গোপন করা হয় নাই।','মিথ্যা প্রমাণিত হইলে প্রচলিত আইনে দণ্ডনীয় হইব।']}}];
+var S={step:1,t:null,d:{},paid:false};
+var DEMO={n1:'মোঃ আব্দুর রহিম',f1:'মোঃ আব্দুল করিম',nid1:'1234567890123',pr1:'১২/এ, ধানমন্ডি, ঢাকা',pm1:'গ্রাম: রামপুর, উপজেলা: সাভার, ঢাকা',mo1:'01711000000',n2:'মোছাঃ ফাতেমা বেগম',f2:'মোঃ সোলায়মান',nid2:'9876543210123',pr2:'ফ্ল্যাট ৩বি, মিরপুর-১০, ঢাকা',pm2:'গ্রাম: চরপাড়া, ময়মনসিংহ',mo2:'01811000000',item:'বাড়ি নং ১২/এ, ৩য় তলা, ধানমন্ডি, ঢাকা',price:'15000',adv:'45000',dur:'12',ntc:'2',date:'2027-01-01',w1n:'মোঃ জাহিদ হাসান',w1a:'ধানমন্ডি, ঢাকা',w2n:'মোঃ শরিফুল ইসলাম',w2a:'মিরপুর, ঢাকা'};
+function steps(){var n=['চুক্তি বাছুন','তথ্য পূরণ','প্রিভিউ','পেমেন্ট'];$('st').innerHTML=n.map(function(x,i){return'<span class="'+(S.step>=i+1?'on':'')+'">'+bn(i+1)+'. '+x+'</span>'}).join('')}
+function render(){steps();var m=$('main');
+if(S.step==1){m.innerHTML='<h2>চুক্তিপত্রের ধরন নির্বাচন</h2><div class="grid">'+T.map(function(t,i){return'<button class="card tpl" onclick="pick('+i+')"><div class="ic">'+bn(i+1)+'</div><b>'+t.t+'</b><small>'+t.d+'</small></button>'}).join('')+'</div>'}
+else if(S.step==2){var t=S.t,aff=t.k=='aff';
+function p(n,lab,x){return'<fieldset><legend>'+lab+'</legend><div class="f">'+inp('n'+x,'নাম')+inp('f'+x,'পিতার নাম')+inp('nid'+x,'এনআইডি নম্বর')+inp('mo'+x,'মোবাইল নম্বর','tel')+inp('pr'+x,'বর্তমান ঠিকানা')+inp('pm'+x,'স্থায়ী ঠিকানা')+'</div></fieldset>'}
+m.innerHTML='<h2>'+t.t+'</h2><button class="btn o" onclick="demo()">ডেমো তথ্য বসান</button><br><br>'+p(0,'১ম পক্ষ ('+t.a+')',1)+(aff?'':p(0,'২য় পক্ষ ('+t.b+')',2))+'<fieldset><legend>চুক্তির শর্তাবলি</legend><div class="f">'+inp('item',t.il)+(aff?'':inp('price',t.pl,'number')+inp('adv',t.al,'number'))+(t.k=='veh'||aff?'':inp('dur','মেয়াদ (মাস)','number'))+(t.k=='rent'||t.k=='shop'||t.k=='part'?inp('ntc','নোটিশ পিরিয়ড (মাস)','number'):'')+inp('date','কার্যকর তারিখ','date')+'</div></fieldset><fieldset><legend>সাক্ষীগণ</legend><div class="f">'+inp('w1n','সাক্ষী-১ এর নাম')+inp('w1a','সাক্ষী-১ এর ঠিকানা')+inp('w2n','সাক্ষী-২ এর নাম')+inp('w2a','সাক্ষী-২ এর ঠিকানা')+'</div></fieldset><button class="btn o" onclick="S.step=1;render()">← পিছনে</button> <button class="btn" onclick="S.step=3;render();go(\'app\')">প্রিভিউ দেখুন →</button>'}
+else{doc()}}
+function inp(k,l,ty){return'<div><label>'+l+'</label><input type="'+(ty||'text')+'" value="'+esc(S.d[k]||'')+'" oninput="S.d.'+k+'=this.value"></div>'}
+function pick(i){S.t=T[i];S.step=2;S.paid=false;render();go('app')}
+function demo(){var t=S.t;S.d=Object.assign({},DEMO);if(t.k=='veh')S.d.item='হোন্ডা সিবিআর ১৫০আর, ঢাকা মেট্রো-ল ১২-৩৪৫৬, ইঞ্জিন নং: KC12E-1234567';if(t.k=='land')S.d.item='মৌজা: সাভার, দাগ নং ১২৩, খতিয়ান ৪৫৬, পরিমাণ ৫ কাঠা';if(t.k=='part')S.d.item='"রহিম-ফাতেমা ট্রেডার্স", ঢাকা, খুচরা বাণিজ্য';if(t.k=='aff')S.d.item='আমার নাম ও পিতার নামের বানান ভিন্ন নথিতে আলাদা থাকিলেও আমি একই ব্যক্তি';if(t.k!='rent'&&t.k!='shop'){S.d.price='500000'}render()}
+function party(d,x,role){return'<b>'+esc(d['n'+x])+'</b>, পিতা: '+esc(d['f'+x])+', এনআইডি: '+bn(esc(d['nid'+x]))+', মোবাইল: '+bn(esc(d['mo'+x]))+', বর্তমান ঠিকানা: '+esc(d['pr'+x])+', স্থায়ী ঠিকানা: '+esc(d['pm'+x])+', অতঃপর <b>"'+role+'"</b> নামে অভিহিত।'}
+function doc(){var t=S.t,d=S.d,aff=t.k=='aff';
+var cl=t.cl(d).map(function(c,i){return'<p><b>'+bn(i+1)+'।</b> '+c+'</p>'}).join('');
+var paper='<div class="paper '+(S.paid?'':'lock')+'" id="paper">'+(S.paid?'':'<div class="wm"><span>PREVIEW - ১০ টাকা পেমেন্ট করে ডাউনলোড করুন</span></div>')+
+'<div class="stamp"><span>স্ট্যাম্পের জন্য নির্ধারিত ফাঁকা স্থান<br>(৩.৫ ইঞ্চি)</span></div>'+
+'<p style="text-align:center">বিসমিল্লাহির রাহমানির রাহিম</p><h3>'+t.t+'</h3><div class="nop" style="text-align:center;font-size:12px;color:#475569;margin:-6px 0 12px">প্রযোজ্য স্ট্যাম্প: '+t.st+'</div>'+
+(aff?'<p>আমি, '+party(d,1,t.a)+'</p>':'<p>অদ্যকার চুক্তিপত্র সম্পাদন করিলাম '+dt(d.date)+' তারিখে '+t.law+' এর বিধান সাপেক্ষে।</p><p><b>১ম পক্ষ:</b> '+party(d,1,t.a)+'</p><p style="text-align:center">এবং</p><p><b>২য় পক্ষ:</b> '+party(d,2,t.b)+'</p><p>এক্ষণে উভয় পক্ষ স্বেচ্ছায়, সজ্ঞানে ও অবিচল চিত্তে নিম্নলিখিত শর্তাবলিতে আবদ্ধ হইলেন:</p>')+
+(t.k=='rent'||t.k=='shop'?'<p><b>সম্পত্তির বিবরণ:</b> '+esc(d.item)+'</p>':'')+cl+
+'<p><b>'+bn(t.cl(d).length+1)+'।</b> এই চুক্তি সংক্রান্ত কোনো বিরোধ প্রথমে সালিশি বা আপসের মাধ্যমে এবং ব্যর্থ হইলে এখতিয়ারসম্পন্ন আদালতে নিষ্পত্তি হইবে।</p><p>এতদর্থে সজ্ঞানে, সুস্থ মস্তিষ্কে ও স্বেচ্ছায় নিম্নোক্ত সাক্ষীগণের সম্মুখে স্বাক্ষর করিলাম।</p>'+
+'<div class="sig"><div><br>__________<br>'+t.a+'<br>'+esc(d.n1)+'</div>'+(aff?'':'<div><br>__________<br>'+t.b+'<br>'+esc(d.n2)+'</div>')+'</div>'+
+'<p style="margin-top:28px"><b>সাক্ষীগণ:</b></p><div class="sig" style="margin-top:8px"><div>১। __________<br>'+esc(d.w1n)+'<br>'+esc(d.w1a)+'</div><div>২। __________<br>'+esc(d.w2n)+'<br>'+esc(d.w2a)+'</div></div></div>';
+$('main').innerHTML='<h2>প্রিভিউ</h2><div class="stb"><b>এই চুক্তির জন্য কিনতে হবে:</b> '+t.st+'<small>'+(t.sn||'এই মূল্যের নন-জুডিশিয়াল স্ট্যাম্প পেপার কিনে তাতে প্রিন্ট করুন।')+'</small></div>'+(S.paid?'<div class="ok">পেমেন্ট সফল! এখন ডকুমেন্টটি প্রিন্ট বা PDF করা যাবে। (ব্রাউজারের Print → Save as PDF; এখানে আর্টিফ্যাক্টের Export → PDF ব্যবহার করুন)</div>':'')+paper+'<br><button class="btn o" onclick="S.step=2;render()">← সম্পাদনা</button> '+(S.paid?'':'<button class="btn" onclick="payOpen()">ডাউনলোড করুন (মাত্র ১০ টাকা)</button>');
+if(!S.paid){var p=$('paper');['copy','cut','contextmenu','dragstart'].forEach(function(e){p.addEventListener(e,function(ev){ev.preventDefault()})});}
+steps()}
+// ===== পেমেন্ট (এখানে আসল bKash/UddoktaPay API বসাবেন) =====
+var CFG={amount:10,createPayment:function(m,num){return new Promise(function(r){setTimeout(r,600)})},verify:function(m,num,pin){return new Promise(function(r){setTimeout(function(){r({ok:true})},1200)})}};
+var P={m:'bkash',s:1,num:''};
+function payOpen(){P={m:'bkash',s:1,num:''};pm()}
+function pm(){var b=P.m=='bkash',h='<div class="m"><div class="card"><b style="font-size:18px">পেমেন্ট — ১০ টাকা</b><div class="pay"><button class="bk '+(b?'on':'')+'" onclick="P.m=\'bkash\';pm()">বিকাশ</button><button class="ng '+(b?'':'on')+'" onclick="P.m=\'nagad\';pm()">নগদ</button></div>';
+if(P.s==1)h+='<label>'+(b?'বিকাশ':'নগদ')+' নম্বর</label><input id="pn" type="tel" placeholder="01XXXXXXXXX" value="'+P.num+'"><br><br><button class="btn" onclick="pn1()">পরবর্তী</button> <button class="btn o" onclick="pc()">বাতিল</button><p id="er" style="color:#dc2626"></p>';
+else if(P.s==2)h+='<label>পিন দিন (ডেমোতে যেকোনো পিন চলবে)</label><input id="pp" type="password" inputmode="numeric" maxlength="5"><br><br><button class="btn" onclick="pn2()">১০ টাকা পরিশোধ করুন</button> <button class="btn o" onclick="pc()">বাতিল</button><p id="er" style="color:#dc2626"></p>';
+else h+='<p>পেমেন্ট যাচাই হচ্ছে...</p>';
+$('modal').innerHTML=h+'</div></div>'}
+function pc(){$('modal').innerHTML=''}
+function pn1(){var v=$('pn').value.replace(/\D/g,'');if(v.length<11){$('er').textContent='সঠিক ১১ ডিজিটের নম্বর দিন';return}P.num=v;P.s=2;CFG.createPayment(P.m,v);pm()}
+function pn2(){var v=$('pp').value;if(v.length<4){$('er').textContent='কমপক্ষে ৪ ডিজিটের পিন দিন';return}P.s=3;pm();CFG.verify(P.m,P.num,v).then(function(r){if(r.ok){S.paid=true;pc();doc();go('app')}})}
+render();
+</script></body></html>
